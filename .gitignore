@@ -1,2 +1,5 @@
 __pycache__/calculator.cpython-312.pyc
 __pycache__/test_calculator.cpython-312.pyc
+*.exe
+*.bin
+*.o
